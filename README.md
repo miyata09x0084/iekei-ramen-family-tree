@@ -10,7 +10,7 @@
 
 *An interactive family tree of Iekei ramen shops in the Kanto region, tracing 28 shops across 7 generations back to Yoshimuraya.*
 
-[![家系図の画面。吉村家を選ぶと右に詳細パネルが開き、Google マップへのリンクが表示される](docs/screenshot.jpg)](https://iekei-ramen-family-tree.vercel.app)
+[![家系図の画面。吉村家を頂点に 28 店・7 世代の系譜が縦書きの屋号で並び、系統ごとに色分けされている](docs/screenshot.jpg)](https://iekei-ramen-family-tree.vercel.app)
 
 ## 何ができるか
 
